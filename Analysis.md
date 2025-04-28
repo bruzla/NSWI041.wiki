@@ -18,13 +18,13 @@ This page contains the analysis for the Carsharing App.
 
 - Use case diagram:
 
-![Use Case Diagram](/usecase_diagram/usecase_diagram.svg)
+![Use Case Diagram](https://github.com/user-attachments/assets/c67b4ce6-edba-476e-a96a-d816959ee464)
 
 # Domain Model
 
 ## Diagram
 
-![Domain Model Diagram](/domain_model/domain_model.svg)
+![Domain Model Diagram](https://github.com/user-attachments/assets/8d715495-b39d-40a0-8625-15aae6c05cfb)
 
 ## Classes
 
