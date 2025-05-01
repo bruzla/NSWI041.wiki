@@ -76,6 +76,9 @@ Defines restrictions for vehicle usage.
 ### Availability Schedule
 Specifies when a vehicle is available for booking.
 
+### Photo
+Photo of the vehicle or anything in general which is related to this application.
+
 
 
 
