@@ -23,8 +23,7 @@ This page contains the analysis for the Carsharing App.
 # Domain Model
 
 ## Diagram
-
-![Domain Model Diagram](https://github.com/user-attachments/assets/8d715495-b39d-40a0-8625-15aae6c05cfb)
+![domain_model](https://github.com/user-attachments/assets/2b28660b-82a2-43b7-9eac-b1a0c138b323)
 
 ## Classes
 
