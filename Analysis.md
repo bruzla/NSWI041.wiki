@@ -79,7 +79,7 @@ Specifies when a vehicle is available for booking.
 Photo of the vehicle or anything in general which is related to this application.
 
 ### Geographic boundary
-Deines where the borrower is able to drive the vehicle.
+Defines where the borrower is able to drive the vehicle.
 
 
 
